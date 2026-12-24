@@ -183,7 +183,7 @@ export default function Book() {
             <li>— Your footage and personal information are stored securely, accessed only by authorised Black Diamond Labs Limited personnel for the purpose of your review, and footage is deleted within 30 days of your consultation unless you request otherwise.</li>
             <li>— Consultations are not recorded unless agreed in advance by all parties.</li>
             <li>— For athletes under 18, a parent, guardian or other responsible adult must be present during the consultation.</li>
-            <li>— Launch pricing is available for a limited time and pricing is subject to change.</li>
+            <li>— Pricing is subject to change.</li>
           </ul>
 
           <H>Athlete consent <span className="text-xs font-normal text-white/40">(all required)</span></H>

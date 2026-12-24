@@ -34,7 +34,7 @@ export default function Performance() {
       <section className="relative z-10 pt-36 pb-16 px-6 sm:px-12 text-center">
         <div className="fixed inset-0 z-0 pointer-events-none">
           <div className="w-full h-full" style={{ backgroundImage: 'url(/performance-bg.jpg)', backgroundSize: 'cover', backgroundPosition: 'center 25%' }} />
-          <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.92) 100%)' }} />
+          <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.7) 100%)' }} />
         </div>
         <div className="relative z-10">
           {/* eslint-disable-next-line @next/next/no-img-element */}

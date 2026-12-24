@@ -214,7 +214,7 @@ export default function Home() {
               <BrandCard
                 name="Black Diamond Performance"
                 nameSplit={{ first: "Black Diamond ", second: "Performance", secondColor: "#A855F7" }}
-                tagline="Bookings open — $99 launch price, limited time."
+                tagline="Bookings open."
                 taglineStyle={{ color: "#A855F7" }}
                 description="Expert video analysis and a live one-on-one consultation with Black Diamond Labs personnel - experts in their field."
                 href="/performance"

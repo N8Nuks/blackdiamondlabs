@@ -31,7 +31,7 @@ export default function Performance() {
       <style>{`@keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }`}</style>
 
       {/* Hero */}
-      <section className="relative z-10 pt-36 pb-16 px-6 sm:px-12 text-center">
+      <section className="relative z-10 pt-11 pb-16 px-6 sm:px-12 text-center">
         <div className="fixed inset-0 z-0 pointer-events-none">
           <div className="w-full h-full" style={{ backgroundImage: 'url(/performance-bg.jpg)', backgroundSize: 'cover', backgroundPosition: 'center 25%' }} />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.7) 100%)' }} />

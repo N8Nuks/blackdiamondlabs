@@ -96,7 +96,7 @@ export default function Book() {
             <span className="text-white/30 line-through">$180 NZD</span>
             <span className="text-2xl font-black" style={bdpText}>$99 NZD</span>
           </div>
-          <p className="text-xs text-white/40 mb-2">Launch price — limited time. Complete this form and you&apos;ll go straight to secure payment. Your consultation is confirmed by email once your footage is received. Inclusive of GST where applicable.</p>
+          <p className="text-xs text-white/40 mb-2">Complete this form and you&apos;ll go straight to secure payment. Your consultation is confirmed by email once your footage is received. Inclusive of GST where applicable.</p>
 
           <H>Athlete details</H>
           <div className="grid sm:grid-cols-2 gap-4">
